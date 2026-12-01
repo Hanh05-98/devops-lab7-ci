@@ -1,0 +1,4 @@
+Họ và tên: Ngô Hoàng Anh
+MSSV: DTC235180008
+Môn học: Vận hành và Bảo trì Phần mềm (DevOps)
+Bài tập: Lab 7 - Triển khai CI Pipeline với Jenkins, Nexus & SonarQube
